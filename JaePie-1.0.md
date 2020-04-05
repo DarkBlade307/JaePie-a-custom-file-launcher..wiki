@@ -1,0 +1,4 @@
+# JaePie V1.0
+This is the most basic version of JaePie, and the first. Written in python and using Tkinter, this is a very basic file launcher. The lack of customisation set a new path for the launcher...
+
+JaePie 1.0 is very basic for a launcher. When you install it, it creates its own programs folder. This folder is where you put the files you want JaePie to run. You then need to register the filename with the program. And then you are able to run the program thats in the folder. There are three buttons in JaePie 1, allowing for three possible programs you can launch. The buttons are three set colours, however this is about to change.
