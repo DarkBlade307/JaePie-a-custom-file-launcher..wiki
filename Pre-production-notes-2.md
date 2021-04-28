@@ -1,0 +1,1 @@
+I have decided to move away from Tkinter for JaePie 2.0 and am now looking at pygame as an option. Pygame allows for more customisation for many different elements. With pygame I will also be able to add infinite buttons, all of which will be fully customisable.
